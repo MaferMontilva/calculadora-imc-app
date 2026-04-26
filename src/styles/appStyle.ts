@@ -94,49 +94,158 @@ export const formStyles = StyleSheet.create({
 });
 export const resultadoStyles = StyleSheet.create({
   tarjeta: {
-    backgroundColor: COLORS.blanco,
+    borderWidth: 1,
+    borderRadius: 14,
+    padding: 16,
     marginHorizontal: 16,
-    borderRadius: 16,
-    padding: 20,
     marginBottom: 16,
-    shadowColor: "#000",
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.08,
-    shadowRadius: 8,
-    elevation: 3,
   },
+
   nombre: {
+    fontSize: 15,
+    marginBottom: 8,
+    color: "#6B7280",
+  },
+
+  valorIMC: {
+    fontSize: 34,
+    fontWeight: "bold",
+    marginBottom: 10,
+  },
+
+  chip: {
+    alignSelf: "flex-start",
+    borderRadius: 16,
+    paddingHorizontal: 14,
+    paddingVertical: 6,
+    marginBottom: 16,
+  },
+
+  chipTexto: {
     fontSize: 16,
     fontWeight: "600",
-    color: COLORS.textoOscuro,
-    marginBottom: 6,
   },
-  imc: {
-    fontSize: 42,
-    fontWeight: "800",
-    marginBottom: 8,
-  },
-  diagnostico: {
-    alignSelf: "flex-start",
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: 12,
-    color: COLORS.blanco,
-    fontSize: 14,
-    fontWeight: "700",
+
+  barraBase: {
+    height: 6,
+    backgroundColor: "#E5E7EB",
+    borderRadius: 10,
+    overflow: "hidden",
     marginBottom: 16,
   },
-  botonHistorial: {
+
+  barraProgreso: {
+  height: "100%",
+  borderRadius: 10,
+ },
+
+  botonAgregar: {
     borderWidth: 1.5,
-    borderColor: COLORS.primario,
     borderRadius: 12,
     paddingVertical: 12,
     alignItems: "center",
+    justifyContent: "center",
   },
-  botonHistorialTexto: {
-    color: COLORS.primario,
-    fontSize: 15,
-    fontWeight: "700",
+
+  botonAgregarTexto: {
+    fontSize: 16,
+    fontWeight: "600",
+  },
+
+  /* BAJO PESO */
+  tarjetaBajoPeso: {
+    backgroundColor: "#EFF6FF",
+    borderColor: "#93C5FD",
+  },
+  valorBajoPeso: {
+    color: "#2563EB",
+  },
+  chipBajoPeso: {
+    backgroundColor: "#3B82F6",
+  },
+  botonBajoPeso: {
+    borderColor: "#3B82F6",
+    backgroundColor: "#EFF6FF",
+  },
+  botonTextoBajoPeso: {
+    color: "#2563EB",
+  },
+  barraBajoPeso: {
+    backgroundColor: "#3B82F6",
+  },
+
+  /* PESO NORMAL */
+  tarjetaPesoNormal: {
+    backgroundColor: "#ECFDF5",
+    borderColor: "#A7F3D0",
+  },
+  valorPesoNormal: {
+    color: "#10B981",
+  },
+  chipPesoNormal: {
+    backgroundColor: "#D1FAE5",
+  },
+  botonPesoNormal: {
+    borderColor: "#6EE7B7",
+    backgroundColor: "#ECFDF5",
+  },
+  botonTextoPesoNormal: {
+    color: "#10B981",
+  },
+  barraPesoNormal: {
+    backgroundColor: "#10B981",
+  },
+
+  /* SOBREPESO */
+  tarjetaSobrepeso: {
+    backgroundColor: "#FFFBEB",
+    borderColor: "#FCD34D",
+  },
+  valorSobrepeso: {
+    color: "#F59E0B",
+  },
+  chipSobrepeso: {
+    backgroundColor: "#F59E0B",
+  },
+  botonSobrepeso: {
+    borderColor: "#F59E0B",
+    backgroundColor: "#FFFBEB",
+  },
+  botonTextoSobrepeso: {
+    color: "#F59E0B",
+  },
+  barraSobrepeso: {
+    backgroundColor: "#F59E0B",
+  },
+
+  /* OBESIDAD */
+  tarjetaObesidad: {
+    backgroundColor: "#FEF2F2",
+    borderColor: "#FCA5A5",
+  },
+  valorObesidad: {
+    color: "#EF4444",
+  },
+  chipObesidad: {
+    backgroundColor: "#EF4444",
+  },
+  botonObesidad: {
+    borderColor: "#EF4444",
+    backgroundColor: "#FEF2F2",
+  },
+  botonTextoObesidad: {
+    color: "#EF4444",
+  },
+  barraObesidad: {
+    backgroundColor: "#EF4444",
+  },
+
+  /* TEXTOS DE CHIP */
+  chipTextoBlanco: {
+    color: "#FFFFFF",
+  },
+  chipTextoVerde: {
+    color: "#047857",
   },
 });
 

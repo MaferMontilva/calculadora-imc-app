@@ -45,7 +45,7 @@ const App = () => {
   return (
     <View style={globalStyles.pantalla}>
       <ScrollView keyboardShouldPersistTaps="handled">
-        <Header />
+        <Header totalRegistros={registros.length} />
 
         <ImcForm onCalcular={handleCalcularRegistro} />
 
