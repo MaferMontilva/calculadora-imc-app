@@ -230,3 +230,47 @@ export const historialStyles = StyleSheet.create({
     fontWeight: "700",
   },
 });
+export const estadisticasStyles = StyleSheet.create({
+  tarjeta: {
+    backgroundColor: COLORS.blanco,
+    marginHorizontal: 16,
+    borderRadius: 16,
+    padding: 20,
+    marginBottom: 16,
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.08,
+    shadowRadius: 8,
+    elevation: 3,
+  },
+  seccionTitulo: {
+    fontSize: 13,
+    fontWeight: "700",
+    color: COLORS.textoGris,
+    letterSpacing: 1,
+    textTransform: "uppercase",
+    marginBottom: 14,
+  },
+  fila: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    gap: 8,
+  },
+  caja: {
+    flex: 1,
+    backgroundColor: COLORS.inputFondo,
+    borderRadius: 12,
+    paddingVertical: 16,
+    alignItems: "center",
+  },
+  valor: {
+    fontSize: 20,
+    fontWeight: "800",
+    color: COLORS.textoOscuro,
+  },
+  etiqueta: {
+    fontSize: 12,
+    color: COLORS.textoGris,
+    marginTop: 4,
+  },
+});

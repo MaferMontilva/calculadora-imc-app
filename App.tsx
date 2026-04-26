@@ -6,6 +6,7 @@ import { ImcForm } from "./src/components/ImcForm";
 import { ResultadoIMC } from "./src/components/ResultadoIMC";
 import { globalStyles } from "./src/styles/appStyle";
 import { Registro } from "./src/types";
+import { Estadisticas } from "./src/components/Estadisticas";
 
 const App = () => {
   const [registroCalculado, setRegistroCalculado] = useState<Registro | null>(
@@ -52,6 +53,7 @@ const App = () => {
           registro={registroCalculado}
           onAgregarHistorial={handleAgregarHistorial}
         />
+        <Estadisticas registros={registros} />
 
         <Historial
           registros={registros}
